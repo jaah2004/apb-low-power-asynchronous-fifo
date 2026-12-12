@@ -1,2 +1,6 @@
-# apb-low-power-asynchronous-fifo
-Design and Verification of an APB-Controlled Low-Power Asynchronous FIFO using SystemVerilog.
+
+# APB-Controlled Low-Power Asynchronous FIFO
+
+**Design, Verification & Static Timing Analysis**
+
+Design and verification of an APB-controlled low-power asynchronous FIFO using SystemVerilog.
