@@ -1,0 +1,77 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 12 thread(s).
+source /OpenROAD-flow-scripts/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty ./objects/binary_libs/asap7/asap7sc7p5t_AO_RVT_FF_nldm_211120@4256548-1796920321-fbb2a041.blib
+read_liberty ./objects/binary_libs/asap7/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122@69351-1796920321-fbb2a041.blib
+read_liberty ./objects/binary_libs/asap7/asap7sc7p5t_OA_RVT_FF_nldm_211120@3829689-1796920321-fbb2a041.blib
+read_liberty ./objects/binary_libs/asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120@317193-1796920321-fbb2a041.blib
+read_liberty ./objects/binary_libs/asap7/asap7sc7p5t_SEQ_RVT_FF_nldm_220123@1510915-1796920321-fbb2a041.blib
+read_db ./results/asap7/apb_async_fifo/cts35_eco/6_1_fill.odb
+read_sdc ./results/asap7/apb_async_fifo/cts35_eco/6_1_fill.sdc
+source /OpenROAD-flow-scripts/flow/platforms/asap7/setRC.tcl
+write_sdc -no_timestamp ./results/asap7/apb_async_fifo/cts35_eco/6_final.sdc
+write_db ./results/asap7/apb_async_fifo/cts35_eco/6_final.odb
+Deleted 0 routing obstructions
+Elapsed time: 0:00.77[h:]min:sec. CPU time: user 0.80 sys 0.02 (106%). Peak memory: 26328KB.
+Global output passed lec test
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /OpenROAD-flow-scripts/flow/platforms/asap7/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation apb_async_fifo (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 8011 rc segments
+[INFO RCX-0439] Coupling Cap extraction apb_async_fifo ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 56% of 8362 wires extracted
+[INFO RCX-0442] 100% of 8362 wires extracted
+[INFO RCX-0045] Extract 1593 nets, 9580 rsegs, 9580 caps, 8954 ccs
+[INFO RCX-0443] 1593 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+[WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 5.50e-05 W
+Supply voltage   : 7.70e-01 V
+Worstcase voltage: 7.70e-01 V
+Average voltage  : 7.70e-01 V
+Average IR drop  : 3.80e-05 V
+Worstcase IR drop: 1.25e-04 V
+Percentage drop  : 0.02 %
+######################################
+[INFO PSM-0040] All shapes on net VSS are connected.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Total power      : 5.50e-05 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 1.19e-04 V
+Average voltage  : 2.94e-05 V
+Average IR drop  : 2.94e-05 V
+Worstcase IR drop: 1.19e-04 V
+Percentage drop  : 0.02 %
+######################################
+Cell type report:                       Count       Area
+  Fill cell                              1475      95.50
+  Tap cell                                126       3.67
+  Tie cell                                106       4.64
+  Clock buffer                             32       6.27
+  Timing Repair Buffer                    433      43.32
+  Inverter                                128       5.60
+  Clock inverter                            7       0.64
+  Sequential cell                         210      68.41
+  Multi-Input combinational cell          639      64.97
+  Total                                  3156     293.01
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 198 um^2 67% utilization.
+[WARNING GUI-0076] Could not find the Qt platform plugin "wayland" in ""
+Elapsed time: 0:03.55[h:]min:sec. CPU time: user 3.16 sys 1.03 (117%). Peak memory: 277788KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_report                             0        1     1.06       25 N/A

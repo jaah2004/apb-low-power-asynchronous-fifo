@@ -1,0 +1,199 @@
+[2026-12-16 14:59:35.643] [miter_logger] [info] MiterStrategy::run starting
+[2026-12-16 14:59:35.643] [miter_logger] [info] Collecting POs for design 0: apb_async_fifo
+
+[2026-12-16 14:59:35.648] [miter_logger] [info] Collected 258 PIs for design 0
+
+[2026-12-16 14:59:35.648] [miter_logger] [info] Collected 618 POs for design 0
+
+[2026-12-16 14:59:35.648] [miter_logger] [info] design 0 PI summary by model/term (258 total terminals, 12 unique rows):
+| Model                   | Term    | Count |
+|-------------------------|---------|-------|
+| DFFHQNx1_ASAP7_75t_R    | QN      |   128 |
+| DFFASRHQNx1_ASAP7_75t_R | QN      |    82 |
+| apb_async_fifo          | PWDATA  |    32 |
+| apb_async_fifo          | PADDR   |     8 |
+| TIEHIx1_ASAP7_75t_R     | H       |     1 |
+| TIELOx1_ASAP7_75t_R     | L       |     1 |
+| apb_async_fifo          | PCLK    |     1 |
+| apb_async_fifo          | PENABLE |     1 |
+| apb_async_fifo          | PRESETn |     1 |
+| apb_async_fifo          | PSEL    |     1 |
+| apb_async_fifo          | PWRITE  |     1 |
+| apb_async_fifo          | rclk    |     1 |
+
+[2026-12-16 14:59:35.648] [miter_logger] [info] design 0 PO summary by model/term (618 total terminals, 9 unique rows):
+| Model                   | Term    | Count |
+|-------------------------|---------|-------|
+| DFFHQNx1_ASAP7_75t_R    | CLK     |   128 |
+| DFFHQNx1_ASAP7_75t_R    | D       |   128 |
+| DFFASRHQNx1_ASAP7_75t_R | CLK     |    82 |
+| DFFASRHQNx1_ASAP7_75t_R | D       |    82 |
+| DFFASRHQNx1_ASAP7_75t_R | RESETN  |    82 |
+| DFFASRHQNx1_ASAP7_75t_R | SETN    |    82 |
+| apb_async_fifo          | PRDATA  |    32 |
+| apb_async_fifo          | PREADY  |     1 |
+| apb_async_fifo          | PSLVERR |     1 |
+
+[2026-12-16 14:59:35.648] [miter_logger] [info] Collecting POs for design 1: apb_async_fifo
+
+[2026-12-16 14:59:35.652] [miter_logger] [info] size of common inputs: 256
+[2026-12-16 14:59:35.652] [miter_logger] [info] size of diff0 inputs: 0
+[2026-12-16 14:59:35.652] [miter_logger] [info] size of diff1 inputs: 0
+[2026-12-16 14:59:35.652] [miter_logger] [info] Collected 362 PIs for design 1
+
+[2026-12-16 14:59:35.652] [miter_logger] [info] Collected 618 POs for design 1
+
+[2026-12-16 14:59:35.652] [miter_logger] [info] design 1 PI summary by model/term (362 total terminals, 12 unique rows):
+| Model                   | Term    | Count |
+|-------------------------|---------|-------|
+| DFFHQNx1_ASAP7_75t_R    | QN      |   128 |
+| DFFASRHQNx1_ASAP7_75t_R | QN      |    82 |
+| TIEHIx1_ASAP7_75t_R     | H       |    82 |
+| apb_async_fifo          | PWDATA  |    32 |
+| TIELOx1_ASAP7_75t_R     | L       |    24 |
+| apb_async_fifo          | PADDR   |     8 |
+| apb_async_fifo          | PCLK    |     1 |
+| apb_async_fifo          | PENABLE |     1 |
+| apb_async_fifo          | PRESETn |     1 |
+| apb_async_fifo          | PSEL    |     1 |
+| apb_async_fifo          | PWRITE  |     1 |
+| apb_async_fifo          | rclk    |     1 |
+
+[2026-12-16 14:59:35.652] [miter_logger] [info] design 1 PO summary by model/term (618 total terminals, 9 unique rows):
+| Model                   | Term    | Count |
+|-------------------------|---------|-------|
+| DFFHQNx1_ASAP7_75t_R    | CLK     |   128 |
+| DFFHQNx1_ASAP7_75t_R    | D       |   128 |
+| DFFASRHQNx1_ASAP7_75t_R | CLK     |    82 |
+| DFFASRHQNx1_ASAP7_75t_R | D       |    82 |
+| DFFASRHQNx1_ASAP7_75t_R | RESETN  |    82 |
+| DFFASRHQNx1_ASAP7_75t_R | SETN    |    82 |
+| apb_async_fifo          | PRDATA  |    32 |
+| apb_async_fifo          | PREADY  |     1 |
+| apb_async_fifo          | PSLVERR |     1 |
+
+[2026-12-16 14:59:35.652] [miter_logger] [info] normalizeInputs: starting
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff0 input: 2166.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff0 input: 2167.222.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3512.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3511.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3506.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3504.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3502.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3501.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3497.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3513.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3498.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3493.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3492.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3490.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3489.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3487.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3052.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3051.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3050.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3049.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3045.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3044.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3043.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3505.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3042.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3041.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3040.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3037.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3494.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3036.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3035.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3509.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3034.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3516.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3030.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3033.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3039.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3027.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3026.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3025.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3048.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3024.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3023.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3021.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3019.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3018.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3495.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3017.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3486.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3013.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3012.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3010.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3009.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3006.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 2941.222.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3007.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3503.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 2945.222.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 2955.222.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3488.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3496.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3508.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3032.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 2956.222.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 2948.222.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3047.220.0.
+[2026-12-16 14:59:35.652] [miter_logger] [info] diff1 input: 3510.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3008.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3022.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3003.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3515.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2943.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3500.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3020.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3491.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3004.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2962.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3507.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2961.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2960.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3029.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2959.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2949.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2954.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3005.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2953.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2950.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3046.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2952.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2957.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3514.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3499.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2947.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2946.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3031.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2951.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3517.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2944.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3038.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3011.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3016.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2958.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3015.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2963.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3014.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2940.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 2942.222.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] diff1 input: 3028.220.0.
+[2026-12-16 14:59:35.653] [miter_logger] [info] size of common inputs: 256
+[2026-12-16 14:59:35.653] [miter_logger] [info] size of diff0 inputs: 2
+[2026-12-16 14:59:35.653] [miter_logger] [info] size of diff1 inputs: 106
+[2026-12-16 14:59:35.653] [miter_logger] [info] normalizeOutputs: starting
+[2026-12-16 14:59:35.653] [miter_logger] [info] size of common outputs: 618
+[2026-12-16 14:59:35.653] [miter_logger] [info] size of diff0 outputs: 0
+[2026-12-16 14:59:35.653] [miter_logger] [info] size of diff1 outputs: 0
+[2026-12-16 14:59:35.653] [miter_logger] [info] size of PIs in circuit 0: 258
+[2026-12-16 14:59:35.653] [miter_logger] [info] size of PIs in circuit 1: 362
+[2026-12-16 14:59:35.653] [miter_logger] [info] size of POs in circuit 0: 618
+[2026-12-16 14:59:35.653] [miter_logger] [info] size of POs in circuit 1: 618
+[2026-12-16 14:59:35.666] [miter_logger] [info] Building miter expression
+[2026-12-16 14:59:35.666] [miter_logger] [info] Finished building miter expression
+[2026-12-16 14:59:35.666] [miter_logger] [info] Starting solver
+[2026-12-16 14:59:35.666] [miter_logger] [info] SAT solver finished: UNSAT
+[2026-12-16 14:59:35.666] [miter_logger] [info] Circuits are IDENTICAL
