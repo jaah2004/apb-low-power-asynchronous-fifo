@@ -90,6 +90,32 @@ Timing constraints include project-level assumptions and are not equivalent to f
 
 No silicon tape-out or production sign-off is claimed.
 
+## 8. Project Evidence
+
+### Functional Verification
+
+**FIFO Core Simulation**
+
+![FIFO Core Waveform](docs/verification/image003.png)
+
+**APB Integration Verification**
+
+![APB Integration Test](docs/verification/image019.png)
+
+**CDC Clock Ratio Verification**
+
+![CDC Clock Ratio Test](docs/verification/image011.png)
+
+### Physical Design
+
+**ASAP7 Standard Cell Placement**
+
+![Placement](docs/physical_design/image025.png)
+
+**Final Routed Layout**
+
+![Final Routed Layout](docs/physical_design/image033.png)
+
 ## Author
 
 **Jaah Lam**
