@@ -5,6 +5,12 @@
 
 An end-to-end digital design project covering the development and verification of an APB-controlled asynchronous FIFO using SystemVerilog, followed by synthesis and physical design implementation using open-source EDA tools.
 
+## System Architecture
+
+<p align="center">
+  <img src="docs/system_architecture.png" width="800">
+</p>
+
 ## 1. Project Overview
 
 The design supports independent write and read clock domains and uses Gray-coded pointers with clock-domain synchronizers for asynchronous FIFO operation.
