@@ -1,190 +1,97 @@
-\# APB-Controlled Low-Power Asynchronous FIFO
 
+# APB-Controlled Low-Power Asynchronous FIFO
 
+**Design | Functional Verification | Physical Design | Static Timing Analysis**
 
-\*\*Design | Functional Verification | Physical Design | Static Timing Analysis\*\*
+An end-to-end digital design project covering the development and verification of an APB-controlled asynchronous FIFO using SystemVerilog, followed by synthesis and physical design implementation using open-source EDA tools.
 
-
-
-\## Overview
-
-
-
-This project focuses on the design and verification of an APB-controlled asynchronous FIFO using SystemVerilog, followed by synthesis and physical design implementation using open-source EDA tools.
-
-
+## 1. Project Overview
 
 The design supports independent write and read clock domains and uses Gray-coded pointers with clock-domain synchronizers for asynchronous FIFO operation.
 
+## 2. Key Features
 
+- Parameterized asynchronous FIFO architecture
+- APB interface for FIFO control and data access
+- Independent write and read clock domains
+- Gray-coded read and write pointers
+- Clock-domain crossing synchronizers
+- FIFO status and control registers
+- APB read request/acknowledgement handshake
 
-\## Key Features
+## 3. Functional Verification
 
+Verification was performed using Verilator.
 
+Test coverage includes:
 
-\- Parameterized asynchronous FIFO architecture
+- FIFO write and read operations
+- Full and empty conditions
+- Overflow and underflow handling
+- Pointer wrap-around
+- Reset and randomized testing
+- Different clock ratios
+- APB register access and integration
 
-\- APB interface for FIFO control and data access
+**APB Integration Test: 27/27 checks passed.**
 
-\- Independent write and read clock domains
+## 4. Physical Design
 
-\- Gray-coded read and write pointers
+Implemented using the ASAP7 predictive PDK platform and an OpenROAD-based physical design flow.
 
-\- Clock-domain crossing synchronizers
+Flow stages:
+1. Logic synthesis
+2. Placement
+3. Clock Tree Synthesis (CTS)
+4. Global routing
+5. Detailed routing
+6. Final design generation
 
-\- FIFO status and control registers
-
-\- APB read request/acknowledgement handshake
-
-
-
-\## Verification
-
-
-
-Functional verification was performed using Verilator.
-
-
-
-The verification covered:
-
-
-
-\- FIFO write and read operations
-
-\- Full and empty conditions
-
-\- Overflow and underflow handling
-
-\- Pointer wrap-around
-
-\- Reset and randomized testing
-
-\- Different clock ratios
-
-\- APB integration and register access
-
-
-
-\*\*APB Integration Test: 27/27 checks passed.\*\*
-
-
-
-\## Physical Design
-
-
-
-The design was implemented using the ASAP7 predictive PDK platform and an OpenROAD-based physical design flow.
-
-
-
-The flow included:
-
-
-
-\- Logic synthesis
-
-\- Placement
-
-\- Clock Tree Synthesis (CTS)
-
-\- Global routing
-
-\- Detailed routing
-
-\- Final design generation
-
-
-
-\### Final Results
-
-
+### Final Results
 
 | Metric | Result |
-
 |---|---:|
-
 | Final design area | 198 µm² |
-
 | Placement utilization | 67% |
-
 | Detailed-routing DRC violations | 0 |
-
 | Logic Equivalence Check | Passed |
+| Setup violations | 0 |
+| Hold violations | 0 |
 
-| Final setup violations | 0 |
+## 5. Tools & Technologies
 
-| Final hold violations | 0 |
+- SystemVerilog
+- Verilator
+- Yosys
+- OpenROAD
+- ASAP7 Predictive PDK
+- Static Timing Analysis
 
-
-
-\## Tools \& Technologies
-
-
-
-\- SystemVerilog
-
-\- Verilator
-
-\- Yosys
-
-\- OpenROAD
-
-\- ASAP7 Predictive PDK
-
-\- Static Timing Analysis
-
-
-
-\## Project Structure
-
-
+## 6. Project Structure
 
 ```text
-
 .
-
+├── README.md
 ├── rtl/
-
 ├── verification/
-
 ├── constraints/
-
-├── physical\_design/
-
-│   └── final\_results/
-
+├── physical_design/
+│   └── final_results/
 └── docs/
-
-&#x20;   ├── verification/
-
-&#x20;   └── physical\_design/
-
+    ├── verification/
+    └── physical_design/
 ```
 
+## 7. Technical Notes
 
+This project uses an open-source predictive technology platform for educational and portfolio purposes.
 
-\## Notes
-
-
-
-This project uses an open-source predictive technology platform for educational and portfolio purposes. Timing constraints include project-level assumptions and are not equivalent to foundry-qualified sign-off constraints.
-
-
+Timing constraints include project-level assumptions and are not equivalent to foundry-qualified sign-off constraints.
 
 No silicon tape-out or production sign-off is claimed.
 
+## Author
 
+**Jaah Lam**
 
-\## Author
-
-
-
-\*\*Jaah Lam\*\*
-
-
-
-GitHub: https://github.com/jaah2004
-
-
-
+GitHub: [jaah2004](https://github.com/jaah2004)
